@@ -15,7 +15,7 @@
     "express": "^4.19.2",
     "js-cookie": "^3.0.5",
     "react": "18.2.0",
-    "react-native": "0.74.4",
+    "react-native": "0.82.1",
     "react-native-modal": "^13.0.1",
     "react-navigation": "^5.0.0",
     "socket.io-client": "^4.7.5",
